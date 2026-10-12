@@ -1,6 +1,32 @@
 # Changelog
 
-## 7.0.13 (beta)
+## 7.0.17
+
+* Fix cocoa not being treated as a crop in relevant flags
+* Fix overlapping game mode flags sometimes not storing the expected previous game mode
+* Replace PaperLib functionality that doesn't behave as expected on MC 26.1+
+
+## 7.0.16
+
+* Update to 1.21.11.
+* Added experimental Folia support.
+* Workaround an issue where some item/block names aren't adequately translated by the client.
+* Workaround a duplication bug in Paper.
+
+## 7.0.15
+
+* Update to 1.21.10
+* Improve region file loading compatibility with NIO Java APIs
+
+## 7.0.14
+
+* Update to 1.21.5
+* Fix hopper minecarts not being able to take items from containers in protected regions.
+* Fix hopper minecarts not being able to take items from other hopper minecarts in protected regions.
+* Fix non-members being able to leash boats in protected regions.
+* Use new knockback event on Paper servers to better handle mace knockback in pvp and some other knockback situations.
+
+## 7.0.13
 
 * Update to 1.21.4
 * Remove max-stack-size bypass in stack command
@@ -8,6 +34,9 @@
 * Fix flame enchant being blocked as entity damage on the arrow itself.
 * More Paper-specific performance enhancements for hoppers.
 * Fix block-windcharge-explosions config option not doing anything.
+* Improvements to fishing rod protection.
+* More aggressive vehicle protection (vehicle-destroy now needs to be allowed for various non-destructive damage).
+* Move decorated pot usage from interact to chest-access.
 
 ## 7.0.12
 
